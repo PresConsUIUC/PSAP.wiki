@@ -6,6 +6,11 @@ Here is a crash course on installing Ruby 2.1.1 with Rails 4.x for development p
     $ sudo gem install rails
 
 ### Linux Mint
+    In the terminal window, go to Edit -> Profile Preferences
+    Choose the Title and Command tab
+    Check "Run command as a login shell"
+    Click close, open a new terminal window, and close that one
+
     $ sudo apt-get --force-yes install build-essential openssl \
       libreadline6 libreadline6-dev curl git-core zlib1g zlib1g-dev \
       libssl-dev libyaml-dev libsqlite3-0 libsqlite3-dev sqlite3 \
