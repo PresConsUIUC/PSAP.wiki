@@ -2,8 +2,8 @@ Here is a crash course on installing Ruby 2.1.1 with Rails 4.x for development p
 
 ### Mac
     Install Xcode from the App Store
-    $ sudo gem update rails
-    $ sudo gem install rails
+    $ gem update rails
+    $ gem install rails
 
 ### Linux Mint
     In the terminal window, go to Edit -> Profile Preferences
