@@ -17,6 +17,7 @@ These instructions use MacPorts. Follow the instructions in the "Quickstart" sec
 #### 4) Install RVM:
 
 `$ sudo port install curl`
+
 `$ \curl -sSL https://get.rvm.io | bash -s stable`
 
 Then, close your terminal window and open another one.
@@ -28,6 +29,7 @@ Then, close your terminal window and open another one.
 #### 6) Check out the PSAP code:
 
 `$ git clone https://github.com/PresConsUIUC/PSAP.git psap`
+
 `$ cd psap`
 
 #### 7) Install Bundler
