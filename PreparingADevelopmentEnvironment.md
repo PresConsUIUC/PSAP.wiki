@@ -2,6 +2,8 @@ These instructions are provided to assist in getting the PSAP application runnin
 
 ## OS X
 
+### Preparing your environment
+
 #### 1) Install a package manager
 
 These instructions use MacPorts. Follow the instructions in the "Quickstart" section here: [https://www.macports.org/install.php](https://www.macports.org/install.php)
