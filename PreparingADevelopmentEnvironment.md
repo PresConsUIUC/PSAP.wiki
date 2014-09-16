@@ -1,4 +1,6 @@
-## Mac
+These instructions are provided to assist in getting the PSAP application running on your local machine. 
+
+## OS X
 
 #### 1) Install a package manager
 
@@ -67,6 +69,8 @@ This command won't stop running; just leave the terminal window open.
 
 `$ bundle exec rake db:setup`
 
+
+***
 
 ## Linux Mint
 (This is all outdated)
