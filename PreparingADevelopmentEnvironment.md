@@ -28,18 +28,17 @@ Then, close your terminal window and open another one.
 
 `$ rvm install ruby-2.1.1`
 
-#### 6) Check out the PSAP code:
-
-`$ git clone https://github.com/PresConsUIUC/PSAP.git psap`
-
-`$ cd psap`
-
-#### 7) Install Bundler
+#### 6) Install Bundler
 
 `$ gem install bundler`
 
 Or, if it complains about permissions:
 `$ sudo gem install bundler`
+#### 7) Check out the PSAP code:
+
+`$ git clone https://github.com/PresConsUIUC/PSAP.git psap`
+
+`$ cd psap`
 
 #### 8) Install the gems required by the application:
 
