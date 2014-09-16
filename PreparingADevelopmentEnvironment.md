@@ -66,6 +66,8 @@ This command won't stop running; just leave the terminal window open.
 
 #### 3) Go to [http://localhost:3000/](http://localhost:3000/) in a web browser.
 
+Sign in as "normal" or "admin" with password "password".
+
 ### In the future, to update to the latest changes:
 
 `$ git pull`
