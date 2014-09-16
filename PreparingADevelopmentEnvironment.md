@@ -77,6 +77,6 @@ Sign in as "normal" or "admin" with password "password".
 
 ***
 
-## Linux Mint
+## Linux
 
 This hasn't been written yet, but the steps are substantially the same as OS X with the substitution of `apt-get` or `yum` etc. commands for MacPorts commands.
