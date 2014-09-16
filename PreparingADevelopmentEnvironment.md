@@ -4,7 +4,7 @@ These instructions are provided to assist in getting the PSAP application runnin
 
 #### 1) Install a package manager
 
-These instructions use MacPorts. Follow the instructions in the "Quickstart" section here: [https://www.macports.org/install.php]()
+These instructions use MacPorts. Follow the instructions in the "Quickstart" section here: [https://www.macports.org/install.php](https://www.macports.org/install.php)
 
 #### 2) Install Git:
 
@@ -61,7 +61,7 @@ Or, if it complains about permissions:
 
 This command won't stop running; just leave the terminal window open.
 
-#### 3) Go to [http://localhost:3000/]() in a web browser.
+#### 3) Go to [http://localhost:3000/](http://localhost:3000/) in a web browser.
 
 ### In the future, to update to the latest changes:
 
