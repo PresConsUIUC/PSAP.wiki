@@ -1,45 +1,45 @@
-### OS X
+## Mac
 
-##### 1) Install a package manager
+#### 1) Install a package manager
 
 These instructions use MacPorts. Follow the instructions in the "Quickstart" section here: [https://www.macports.org/install.php]()
 
-##### 2) Install Git:
+#### 2) Install Git:
 
 `$ sudo port install git`
 
-##### 3) Install MySQL:
+#### 3) Install MySQL:
 
 `$ sudo port install mysql56`
 
-##### 4) Install RVM:
+#### 4) Install RVM:
 
 `$ sudo port install curl`
 `$ \curl -sSL https://get.rvm.io | bash -s stable`
 
 Then, close your terminal window and open another one.
 
-##### 5) Install Ruby 2.1.1
+#### 5) Install Ruby 2.1.1
 
 `$ rvm install ruby-2.1.1`
 
-##### 6) Check out the PSAP code:
+#### 6) Check out the PSAP code:
 
 `$ git clone https://github.com/PresConsUIUC/PSAP.git psap`
 `$ cd psap`
 
-##### 7) Install Bundler
+#### 7) Install Bundler
 
 `$ gem install bundler`
 
 Or, if it complains about permissions:
 `$ sudo gem install bundler`
 
-##### 8) Install the gems required by the application:
+#### 8) Install the gems required by the application:
 
 `$ bundle install`
 
-##### 9)
+#### 9)
 
 `$ cd config`
 
@@ -47,28 +47,28 @@ Or, if it complains about permissions:
 
 `$ cd ..`
 
-#### Running the application
+### Running the application
 
-##### 1) Seed the database:
+#### 1) Seed the database:
 
 `$ bundle exec rake db:setup`
 
-##### 2) Start the built-in web server:
+#### 2) Start the built-in web server:
 
 `$ rails server`
 
 This command won't stop running; just leave the terminal window open.
 
-##### 3) Go to [http://localhost:3000/]() in a web browser.
+#### 3) Go to [http://localhost:3000/]() in a web browser.
 
-#### In the future, to update to the latest changes:
+### In the future, to update to the latest changes:
 
 `$ git pull`
 
 `$ bundle exec rake db:setup`
 
 
-### Linux Mint
+## Linux Mint
 (This is all outdated)
 
 In the terminal window, go to Edit -> Profile Preferences (or right-click in the window and go to Profiles -> Profile Preferences)
