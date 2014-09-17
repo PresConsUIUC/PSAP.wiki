@@ -28,12 +28,15 @@ These instructions use MacPorts. Follow the instructions in the "Quickstart" sec
 
 `$ rvm install ruby-2.1.1`
 
+If you get a message about "permission denied" related to `/etc/openssl`, ignore it.
+
 #### 6) Install Bundler
 
 `$ gem install bundler`
 
 Or, if it complains about permissions:
 `$ sudo gem install bundler`
+
 #### 7) Check out the PSAP code:
 
 `$ git clone https://github.com/PresConsUIUC/PSAP.git psap`
