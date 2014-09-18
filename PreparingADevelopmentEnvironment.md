@@ -49,11 +49,7 @@ Or, if it complains about permissions:
 
 #### 9)
 
-`$ cd config`
-
-`$ cp database.yml.template database.yml`
-
-`$ cd ..`
+`$ cp config/database.yml.template config/database.yml`
 
 ### Running the application
 
