@@ -51,7 +51,7 @@ Or, if it complains about permissions:
 
 `$ cd config`
 
-`$ ln -s database.yml.template database.yml`
+`$ cp database.yml.template database.yml`
 
 `$ cd ..`
 
