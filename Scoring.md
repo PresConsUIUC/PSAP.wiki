@@ -1,10 +1,15 @@
 The following formulas consider a perfect score to be 1. (Can be normalized to any scale for display.)
 
-Assessment section score (ASS) = sum of question scores in section / # of questions in section
+**Assessment section score (ASS)** = sum of question scores in section / # of questions in section
 
-Format score (FS) = Score of selected format
+if format == Unbound Paper --> Original Document
+  **Format score (FS)** = 0.6 * Support type + 0.4 * Ink/Media type
+else if Bound Paper
 
-Location score =
+else
+  **Format score (FS)** = Score of selected format
+
+**Location score (LS)** = 0.7 * Environment + 0.3 * Emergency Preparedness
 
 **Resource score (RS)** = 0.4 * (FS) + 0.1 * (LS) + 0.05 * (Storage|Container ASS) + 0.05 * (Use|Access ASS) + 0.4 * (Condition ASS)
 
