@@ -1,6 +1,6 @@
-# Calculating an assessment score for a resource
-
 The following formulas consider a perfect score to be 1. (Can be normalized to any scale for display.)
+
+# Calculating an assessment score for a resource
 
 Assessment section score (ASS) = sum of question scores in section / # of questions in section
 
