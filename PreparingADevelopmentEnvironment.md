@@ -55,9 +55,9 @@ Or, if it complains about permissions:
 
 At this point, the application is installed and ready to run, with one exception: if you want outgoing emails to work -- necessary for new user signups, user account email address changes, and password resets:
 
-1) Set `config.action_mailer_smtp_settings` appropriately in `config/environments/development.rb`.
+1) Copy `config/mail.template.yml` to `config/mail.yml`
 
-2) Add your SMTP password to a file called `.smtp_dev_password` in your home directory.
+2) Open `config/mail.yml` and add your own settings. (If you are on the project, these already exist; contact a project member for more information.)
 
 The above is optional; if you skip it, you can still log in and explore 99% of the application's functionality.
 
