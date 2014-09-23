@@ -6,7 +6,9 @@ Assessment section score (ASS) = sum of question scores in section / # of questi
 
 Format score (FS) = Score of selected format
 
-**Resource score** = 0.4 (FS) * 0.1 (location) * 0.05 (Storage|Container ASS) * 0.05 (Use|Access ASS) * 0.4 (Condition ASS)
+Location score =
+
+**Resource score** = 0.4 * (FS) + 0.1 * (LS) + 0.05 * (Storage|Container ASS) + 0.05 * (Use|Access ASS) + 0.4 * (Condition ASS)
 
 # Calculating an assessment score for an institution
 
