@@ -53,11 +53,13 @@ Or, if it complains about permissions:
 
 ### Getting mail to work (optional)
 
-If you want outgoing emails to work -- necessary for new user signups, user account email address changes, and password resets:
+At this point, the application is installed and ready to run, with one exception: if you want outgoing emails to work -- necessary for new user signups, user account email address changes, and password resets:
 
 1) Set `config.action_mailer_smtp_settings` appropriately in `config/environments/development.rb`.
 
 2) Add your SMTP password to a file called `.smtp_dev_password` in your home directory.
+
+The above is optional; if you skip it, you can still log in and explore 99% of the application's functionality.
 
 ### Running the application
 
