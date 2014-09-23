@@ -2,13 +2,13 @@ The following formulas consider a perfect score to be 1. (Can be normalized to a
 
 **Assessment section score (ASS)** = sum of question scores in section / # of questions in section
 
-##### If format is Unbound Paper --> Original Document
+##### _If format is Unbound Paper --> Original Document_
 
 **Format score (FS)** = 0.6 * Support type + 0.4 * Ink/Media type
 
-##### If format is Bound Paper
+##### _If format is Bound Paper_
 
-##### If any other format
+##### _If any other format_
 
 **Format score (FS)** = Score of selected format
 
