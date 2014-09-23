@@ -7,7 +7,7 @@ The following formulas consider a perfect score to be 1. (Can be normalized to a
 else if Bound Paper
 
 else
-    **Format score (FS)** = Score of selected format`
+    **Format score (FS)** = Score of selected format
 
 **Location score (LS)** = `0.7 * Environment + 0.3 * Emergency Preparedness`
 
