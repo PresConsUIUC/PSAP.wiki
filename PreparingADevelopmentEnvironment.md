@@ -1,4 +1,4 @@
-These instructions are provided to assist in getting the PSAP application running on your local machine. 
+These instructions are provided to assist in getting the PSAP application running on your local machine using a SQLite3 database for easy setup.
 
 ## OS X
 
