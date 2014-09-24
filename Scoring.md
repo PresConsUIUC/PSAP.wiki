@@ -8,7 +8,7 @@ The following formulas consider a perfect score to be 1. (Can be normalized to a
 
 #### _If format is Bound Paper_
 
-**Format score (FS)** = 0.6 * Support type + 0.4 * Ink/Media type
+**Format score (FS)** = 0.6 * Page Support type + 0.4 * Ink/Media type
 
 #### _If any other format_
 
