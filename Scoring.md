@@ -1,6 +1,8 @@
-The following formulas consider a perfect score to be 1. (Can be normalized to any scale for display.)
+The following formulas use a score range of 0 to 1. (Can be normalized to any scale for display.)
 
-**Assessment section score (ASS)** = sum of question scores in section / # of questions in section
+**Assessment section weight (ASW)** = 0.05 (Storage|Container ASS); 0.05 (Use|Access ASS); 0.4 (Condition ASS)
+
+**Assessment section score (ASS)** = (sum of question scores in section / # of questions in section) * SW
 
 #### _If format is Unbound Paper --> Original Document_
 
@@ -18,6 +20,6 @@ The following formulas consider a perfect score to be 1. (Can be normalized to a
 #### _All Formats_
 **Location score (LS)** = 0.7 * (Environment LSS) + 0.3 * (Emergency Preparedness LSS)
 
-**Resource score (RS)** = 0.4 * (FS) + 0.1 * (LS) + 0.05 * (Storage|Container ASS) + 0.05 * (Use|Access ASS) + 0.4 * (Condition ASS)
+**Resource score (RS)** = 0.4 * (FS) + 0.1 * (LS) + ASS
 
 **Institution score** = sum of RS in institution / # of assessed resources in institution
