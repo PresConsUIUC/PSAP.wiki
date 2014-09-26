@@ -1,8 +1,10 @@
 The following formulas use a score range of 0 to 1. (Can be normalized to any scale for display.)
 
+**Question score (QS)** = Question score * question weight
+
 **Assessment section weight (ASW)** = 0.05 (Storage|Container ASS); 0.05 (Use|Access ASS); 0.4 (Condition ASS)
 
-**Assessment section score (ASS)** = (sum of question scores in section / # of questions in section) * SW
+**Assessment section score (ASS)** = (sum of QS in section / # of questions in section) * ASW
 
 #### _If format is Unbound Paper --> Original Document_
 
