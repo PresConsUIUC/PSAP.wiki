@@ -1,4 +1,4 @@
-These instructions are provided to assist in getting the PSAP application running on your local machine using a SQLite3 database for easy setup.
+These instructions will assist in getting the PSAP application running on your local machine.
 
 ## OS X
 
@@ -12,11 +12,53 @@ These instructions use MacPorts. Follow the instructions in the "Quickstart" sec
 
 `$ sudo port install git`
 
-#### 3) Install MySQL:
+#### 3) Install PostgreSQL:
 
-`$ sudo port install mysql56`
+`$ sudo port install postgresql94-server`
 
-#### 4) Install RVM:
+#### 4) Set up PostgreSQL:
+
+`sudo mkdir -p /opt/local/var/db/postgresql94`
+
+`sudo chown -R postgres:postgres /opt/local/var/db/postgresql94`
+
+`sudo mkdir -p /opt/local/var/log/postgresql94`
+
+`sudo chown -R postgres:postgres /opt/local/var/log/postgresql94`
+
+`sudo -u postgres /opt/local/lib/postgresql94/bin/initdb -D /opt/local/var/db/postgresql94/defaultdb`
+
+Open pg_hba.conf in an editor:
+
+`sudo nano /opt/local/var/db/postgresql94/defaultdb/pg_hba.conf`
+
+And change the line:
+
+`local  all  all  peer`
+
+to:
+
+`local  all  all  md5`
+
+Create a psap user:
+
+`sudo su - postgres`
+
+`psql`
+
+`UPDATE pg_database SET datistemplate=false`
+`WHERE datname='template1';`
+
+`DROP DATABASE Template1;`
+
+`CREATE DATABASE template1 WITH OWNER=postgres ENCODING='UTF-8'` `LC_COLLATE='en_US.utf8' LC_CTYPE='en_US.utf8' TEMPLATE template0;`
+
+`UPDATE pg_database SET datistemplate=true WHERE` `datname='template1';`
+
+`CREATE USER psap WITH password 'psap';`
+`ALTER USER psap CREATEDB;`
+
+#### 5) Install RVM:
 
 `$ sudo port install curl`
 
@@ -24,30 +66,30 @@ These instructions use MacPorts. Follow the instructions in the "Quickstart" sec
 
 `$ source ~/.bash_profile`
 
-#### 5) Install Ruby 2.1.1
+#### 6) Install Ruby 2.1.1
 
 `$ rvm install ruby-2.1.1`
 
 If you get a message about "permission denied" related to `/etc/openssl`, ignore it.
 
-#### 6) Install Bundler
+#### 7) Install Bundler
 
 `$ gem install bundler`
 
 Or, if it complains about permissions:
 `$ sudo gem install bundler`
 
-#### 7) Check out the PSAP code:
+#### 8) Check out the PSAP code:
 
 `$ git clone https://github.com/PresConsUIUC/PSAP.git psap`
 
 `$ cd psap`
 
-#### 8) Install the gems required by the application:
+#### 9) Install the gems required by the application:
 
 `$ bundle install`
 
-#### 9)
+#### 10)
 
 `$ cp config/database.yml.template config/database.yml`
 
