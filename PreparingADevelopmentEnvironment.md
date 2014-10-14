@@ -105,19 +105,33 @@ The above is optional; if you skip it, you can still log in and explore 99% of t
 
 ### Running the application
 
-#### 1) Seed the database:
+#### 1) Start PostgreSQL:
+
+`sudo su postgres -c '/opt/local/lib/postgresql94/bin/pg_ctl -D /opt/local/var/db/postgresql94/defaultdb' start`
+
+#### 2) Seed the database:
 
 `$ bundle exec rake db:setup`
 
-#### 2) Start the built-in web server:
+#### 3) Start the built-in web server:
 
 `$ rails server`
 
 This command won't stop running; just leave the terminal window open.
 
-#### 3) Go to [http://localhost:3000/](http://localhost:3000/) in a web browser.
+#### 4) Go to [http://localhost:3000/](http://localhost:3000/) in a web browser.
 
 Sign in as "normal" or "admin" with password "password".
+
+### Stopping the application:
+
+1) Stop Rails:
+
+ctrl+c in the terminal window from which you launched `rails server`.
+
+2) Stop PostgreSQL:
+
+`sudo su postgres -c '/opt/local/lib/postgresql94/bin/pg_ctl -D /opt/local/var/db/postgresql94/defaultdb' stop`
 
 ### In the future, to update to the latest changes:
 
