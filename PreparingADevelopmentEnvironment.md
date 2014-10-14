@@ -40,6 +40,10 @@ to:
 
 `local  all  all  md5`
 
+Start the server:
+
+`sudo su postgres -c '/opt/local/lib/postgresql94/bin/pg_ctl -D /opt/local/var/db/postgresql94/defaultdb' start`
+
 Create a psap user:
 
 `sudo su - postgres`
