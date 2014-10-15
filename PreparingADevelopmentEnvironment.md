@@ -1,4 +1,4 @@
-These instructions will assist in getting the PSAP application running on your local machine.
+These instructions will assist in getting the PSAP application running on your local machine. They are intended to be as quick as possible.
 
 ## OS X
 
@@ -6,7 +6,7 @@ These instructions will assist in getting the PSAP application running on your l
 
 #### 1) Install a package manager
 
-These instructions use MacPorts. Follow the instructions in the "Quickstart" section here: [https://www.macports.org/install.php](https://www.macports.org/install.php)
+You could choose Brew instead, but these instructions use MacPorts. Follow the instructions in the "Quickstart" section here: [https://www.macports.org/install.php](https://www.macports.org/install.php)
 
 #### 2) Install Git:
 
@@ -28,40 +28,40 @@ These instructions use MacPorts. Follow the instructions in the "Quickstart" sec
 
 `$ sudo -u postgres /opt/local/lib/postgresql94/bin/initdb -D /opt/local/var/db/postgresql94/defaultdb`
 
-Open pg_hba.conf in an editor:
-
-`$ sudo nano /opt/local/var/db/postgresql94/defaultdb/pg_hba.conf`
-
-And change the line:
-
-`local  all  all  peer`
-
-to:
-
-`local  all  all  md5`
-
-Start the server:
-
-`$ sudo su postgres -c '/opt/local/lib/postgresql94/bin/pg_ctl -D /opt/local/var/db/postgresql94/defaultdb' start`
-
-Create a psap user:
+Change the postgres user's locale:
 
 `$ sudo su - postgres`
 
-`$ psql`
+`$ cat <<EOT >> ~/.profile`
+`export LC_ALL=en_US.UTF-8`
+`export LANG=en_US.UTF-8`
+`EOT`
 
-`> UPDATE pg_database SET datistemplate=false`
+`$ source ~/.profile`
+
+Start the server:
+
+`$ sudo su postgres -c '/opt/local/lib/postgresql94/bin/pg_ctl -D
+/opt/local/var/db/postgresql94/defaultdb start'`
+
+Create a psap user:
+
+`$ /opt/local/lib/postgresql94/bin/psql`
+
+`postgres=# UPDATE pg_database SET datistemplate=false`
 `WHERE datname='template1';`
 
-`> DROP DATABASE Template1;`
+`postgres=# DROP DATABASE Template1;`
 
-`> CREATE DATABASE template1 WITH OWNER=postgres ENCODING='UTF-8'` `LC_COLLATE='en_US.utf8' LC_CTYPE='en_US.utf8' TEMPLATE template0;`
+`postgres=# CREATE DATABASE template1 WITH OWNER=postgres ENCODING='UTF-8'` `LC_COLLATE='en_US.UTF-8' LC_CTYPE='en_US.UTF-8' TEMPLATE template0;`
 
-`> UPDATE pg_database SET datistemplate=true WHERE` `datname='template1';`
+`postgres=# UPDATE pg_database SET datistemplate=true WHERE` `datname='template1';`
 
-`> CREATE USER psap WITH password 'psap';`
+`postgres=# CREATE USER psap WITH password 'psap';`
 
-`> ALTER USER psap CREATEDB;`
+`postgres=# ALTER USER psap CREATEDB;`
+
+`postgres=# \q`
 
 #### 5) Install RVM:
 
@@ -112,7 +112,7 @@ The above is optional; if you skip it, you can still log in and explore 99% of t
 
 #### 1) Start PostgreSQL:
 
-`sudo su postgres -c '/opt/local/lib/postgresql94/bin/pg_ctl -D /opt/local/var/db/postgresql94/defaultdb' start`
+`$ sudo su postgres -c '/opt/local/lib/postgresql94/bin/pg_ctl -D /opt/local/var/db/postgresql94/defaultdb start'`
 
 #### 2) Seed the database:
 
@@ -136,7 +136,7 @@ ctrl+c in the terminal window from which you launched `rails server`.
 
 2) Stop PostgreSQL:
 
-`sudo su postgres -c '/opt/local/lib/postgresql94/bin/pg_ctl -D /opt/local/var/db/postgresql94/defaultdb' stop`
+`sudo su postgres -c '/opt/local/lib/postgresql94/bin/pg_ctl -D /opt/local/var/db/postgresql94/defaultdb stop'`
 
 ### In the future, to update to the latest changes:
 
