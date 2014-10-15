@@ -18,19 +18,19 @@ These instructions use MacPorts. Follow the instructions in the "Quickstart" sec
 
 #### 4) Set up PostgreSQL:
 
-`sudo mkdir -p /opt/local/var/db/postgresql94`
+`$ sudo mkdir -p /opt/local/var/db/postgresql94`
 
-`sudo chown -R postgres:postgres /opt/local/var/db/postgresql94`
+`$ sudo chown -R postgres:postgres /opt/local/var/db/postgresql94`
 
-`sudo mkdir -p /opt/local/var/log/postgresql94`
+`$ sudo mkdir -p /opt/local/var/log/postgresql94`
 
-`sudo chown -R postgres:postgres /opt/local/var/log/postgresql94`
+`$ sudo chown -R postgres:postgres /opt/local/var/log/postgresql94`
 
-`sudo -u postgres /opt/local/lib/postgresql94/bin/initdb -D /opt/local/var/db/postgresql94/defaultdb`
+`$ sudo -u postgres /opt/local/lib/postgresql94/bin/initdb -D /opt/local/var/db/postgresql94/defaultdb`
 
 Open pg_hba.conf in an editor:
 
-`sudo nano /opt/local/var/db/postgresql94/defaultdb/pg_hba.conf`
+`$ sudo nano /opt/local/var/db/postgresql94/defaultdb/pg_hba.conf`
 
 And change the line:
 
@@ -42,25 +42,26 @@ to:
 
 Start the server:
 
-`sudo su postgres -c '/opt/local/lib/postgresql94/bin/pg_ctl -D /opt/local/var/db/postgresql94/defaultdb' start`
+`$ sudo su postgres -c '/opt/local/lib/postgresql94/bin/pg_ctl -D /opt/local/var/db/postgresql94/defaultdb' start`
 
 Create a psap user:
 
-`sudo su - postgres`
+`$ sudo su - postgres`
 
-`psql`
+`$ psql`
 
-`UPDATE pg_database SET datistemplate=false`
+`> UPDATE pg_database SET datistemplate=false`
 `WHERE datname='template1';`
 
-`DROP DATABASE Template1;`
+`> DROP DATABASE Template1;`
 
-`CREATE DATABASE template1 WITH OWNER=postgres ENCODING='UTF-8'` `LC_COLLATE='en_US.utf8' LC_CTYPE='en_US.utf8' TEMPLATE template0;`
+`> CREATE DATABASE template1 WITH OWNER=postgres ENCODING='UTF-8'` `LC_COLLATE='en_US.utf8' LC_CTYPE='en_US.utf8' TEMPLATE template0;`
 
-`UPDATE pg_database SET datistemplate=true WHERE` `datname='template1';`
+`> UPDATE pg_database SET datistemplate=true WHERE` `datname='template1';`
 
-`CREATE USER psap WITH password 'psap';`
-`ALTER USER psap CREATEDB;`
+`> CREATE USER psap WITH password 'psap';`
+
+`> ALTER USER psap CREATEDB;`
 
 #### 5) Install RVM:
 
