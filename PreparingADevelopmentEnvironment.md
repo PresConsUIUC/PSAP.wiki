@@ -33,8 +33,11 @@ Change the postgres user's locale:
 `$ sudo su - postgres`
 
 `$ cat <<EOT >> ~/.profile`
+
 `export LC_ALL=en_US.UTF-8`
+
 `export LANG=en_US.UTF-8`
+
 `EOT`
 
 `$ source ~/.profile`
