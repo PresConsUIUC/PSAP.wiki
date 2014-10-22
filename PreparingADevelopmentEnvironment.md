@@ -12,11 +12,15 @@ You could choose Brew instead, but these instructions use MacPorts. Follow the i
 
 `$ sudo port install git`
 
-#### 3) Install PostgreSQL:
+#### 3) Install ImageMagick:
+
+`$ sudo port install ImageMagick`
+
+#### 4) Install PostgreSQL:
 
 `$ sudo port install postgresql94-server`
 
-#### 4) Set up PostgreSQL:
+#### 5) Set up PostgreSQL:
 
 `$ sudo mkdir -p /opt/local/var/db/postgresql94`
 
@@ -66,7 +70,7 @@ Create a psap user:
 
 `postgres=# \q`
 
-#### 5) Install RVM:
+#### 6) Install RVM:
 
 `$ sudo port install curl`
 
@@ -74,30 +78,30 @@ Create a psap user:
 
 `$ source ~/.bash_profile`
 
-#### 6) Install Ruby 2.1.1
+#### 7) Install Ruby 2.1.1
 
 `$ rvm install ruby-2.1.1`
 
 If you get a message about "permission denied" related to `/etc/openssl`, ignore it.
 
-#### 7) Install Bundler
+#### 8) Install Bundler
 
 `$ gem install bundler`
 
 Or, if it complains about permissions:
 `$ sudo gem install bundler`
 
-#### 8) Check out the PSAP code:
+#### 9) Check out the PSAP code:
 
 `$ git clone https://github.com/PresConsUIUC/PSAP.git psap`
 
 `$ cd psap`
 
-#### 9) Install the gems required by the application:
+#### 10) Install the gems required by the application:
 
 `$ bundle install`
 
-#### 10)
+#### 11)
 
 `$ cp config/database.yml.template config/database.yml`
 
