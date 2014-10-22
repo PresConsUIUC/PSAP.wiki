@@ -109,7 +109,7 @@ This is optional; if you skip it, you can still log in and explore 99% of the ap
 
 At this point, the application is installed and ready to run, with one exception: if you want outgoing emails to work -- necessary for new user signups, user account email address changes, and password resets:
 
-1) Copy `config/mail.template.yml` to `config/mail.yml`
+1) `$ cp config/mail.template.yml config/mail.yml`
 
 2) Open `config/mail.yml` and add your own settings. (If you are on the project, these already exist; contact a project member for more information.)
 
