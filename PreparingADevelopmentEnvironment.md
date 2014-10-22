@@ -8,19 +8,14 @@ These instructions will assist in getting the PSAP application running on your l
 
 You could choose Brew instead, but these instructions use MacPorts. Follow the instructions in the "Quickstart" section here: [https://www.macports.org/install.php](https://www.macports.org/install.php)
 
-#### 2) Install Git:
+#### 2) Install dependencies:
 
 `$ sudo port install git`
-
-#### 3) Install ImageMagick:
-
 `$ sudo port install ImageMagick`
-
-#### 4) Install PostgreSQL:
-
+`$ sudo port install ffmpeg +x264 +a52`
 `$ sudo port install postgresql94-server`
 
-#### 5) Set up PostgreSQL:
+#### 3) Set up PostgreSQL:
 
 `$ sudo mkdir -p /opt/local/var/db/postgresql94`
 
@@ -70,7 +65,7 @@ Create a psap user:
 
 `postgres=# \q`
 
-#### 6) Install RVM:
+#### 4) Install RVM:
 
 `$ sudo port install curl`
 
@@ -78,42 +73,42 @@ Create a psap user:
 
 `$ source ~/.bash_profile`
 
-#### 7) Install Ruby 2.1.1
+#### 5) Install Ruby 2.1.1
 
 `$ rvm install ruby-2.1.1`
 
 If you get a message about "permission denied" related to `/etc/openssl`, ignore it.
 
-#### 8) Install Bundler
+#### 6) Install Bundler
 
 `$ gem install bundler`
 
 Or, if it complains about permissions:
 `$ sudo gem install bundler`
 
-#### 9) Check out the PSAP code:
+#### 7) Check out the PSAP code:
 
 `$ git clone https://github.com/PresConsUIUC/PSAP.git psap`
 
 `$ cd psap`
 
-#### 10) Install the gems required by the application:
+#### 8) Install the gems required by the application:
 
 `$ bundle install`
 
-#### 11)
+#### 9)
 
 `$ cp config/database.yml.template config/database.yml`
 
 ### Getting mail to work (optional)
+
+This is optional; if you skip it, you can still log in and explore 99% of the application's functionality.
 
 At this point, the application is installed and ready to run, with one exception: if you want outgoing emails to work -- necessary for new user signups, user account email address changes, and password resets:
 
 1) Copy `config/mail.template.yml` to `config/mail.yml`
 
 2) Open `config/mail.yml` and add your own settings. (If you are on the project, these already exist; contact a project member for more information.)
-
-The above is optional; if you skip it, you can still log in and explore 99% of the application's functionality.
 
 ### Running the application
 
