@@ -101,7 +101,7 @@ Or, if it complains about permissions:
 
 #### 9)
 
-`$ cp config/database.yml.template config/database.yml`
+`$ cp config/database.template.yml config/database.yml`
 
 ### Getting mail to work (optional)
 
