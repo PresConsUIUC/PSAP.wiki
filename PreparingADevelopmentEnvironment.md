@@ -11,8 +11,11 @@ You could choose Brew instead, but these instructions use MacPorts. Follow the i
 #### 2) Install dependencies:
 
 `$ sudo port install git`
+
 `$ sudo port install ImageMagick`
+
 `$ sudo port install ffmpeg +x264 +a52`
+
 `$ sudo port install postgresql94-server`
 
 #### 3) Set up PostgreSQL:
