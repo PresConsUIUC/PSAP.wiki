@@ -143,7 +143,7 @@ ctrl+c in the terminal tab/window from which you launched `rails server`. Or jus
 
 2) Stop PostgreSQL:
 
-$ sudo launchctl unload /Library/LaunchDaemons/org.macports.postgresql94-server.plist
+`$ sudo launchctl unload /Library/LaunchDaemons/org.macports.postgresql94-server.plist`
 
 ### In the future, to update to the latest changes:
 
