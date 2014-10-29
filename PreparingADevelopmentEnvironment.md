@@ -117,7 +117,9 @@ At this point, the application is installed and ready to run, with one exception
 
 #### 1) Start PostgreSQL:
 
-`$ sudo su postgres -c '/opt/local/lib/postgresql94/bin/pg_ctl -D /opt/local/var/db/postgresql94/defaultdb start'`
+This will make PostgreSQL start up every time your computer boots:
+
+`$ sudo launchctl load -w /Library/LaunchDaemons/org.macports.postgresql94-server.plist`
 
 #### 2) Seed the database:
 
@@ -137,11 +139,11 @@ Sign in as "normal" or "admin" with password "password".
 
 1) Stop Rails:
 
-ctrl+c in the terminal window from which you launched `rails server`.
+ctrl+c in the terminal tab/window from which you launched `rails server`. Or just close the terminal tab/window.
 
 2) Stop PostgreSQL:
 
-`sudo su postgres -c '/opt/local/lib/postgresql94/bin/pg_ctl -D /opt/local/var/db/postgresql94/defaultdb stop'`
+$ sudo launchctl unload /Library/LaunchDaemons/org.macports.postgresql94-server.plist
 
 ### In the future, to update to the latest changes:
 
