@@ -94,7 +94,7 @@ If you get a message about "permission denied" related to `/etc/openssl`, ignore
 
 #### 8) Install the gems required by the application:
 
-`gem install pg -v '0.17.1' -- --with-pg-config=/opt/local/lib/postgresql94/bin/pg_config`
+`$ gem install pg -v '0.17.1' -- --with-pg-config=/opt/local/lib/postgresql94/bin/pg_config`
 
 `$ bundle install`
 
