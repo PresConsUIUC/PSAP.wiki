@@ -86,9 +86,6 @@ If you get a message about "permission denied" related to `/etc/openssl`, ignore
 
 `$ gem install bundler`
 
-Or, if it complains about permissions:
-`$ sudo gem install bundler`
-
 #### 7) Check out the PSAP code:
 
 `$ git clone https://github.com/PresConsUIUC/PSAP.git psap`
@@ -96,6 +93,8 @@ Or, if it complains about permissions:
 `$ cd psap`
 
 #### 8) Install the gems required by the application:
+
+`gem install pg -v '0.17.1' -- --with-pg-config=/opt/local/lib/postgresql94/bin/pg_config`
 
 `$ bundle install`
 
