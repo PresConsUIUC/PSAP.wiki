@@ -20,7 +20,7 @@ The following formulas use a score range of 0 to 1. (Can be normalized to any sc
 
 
 #### _All Formats_
-**Location score (LS)** = 0.7 * (Environment LSS) + 0.3 * (Emergency Preparedness LSS)
+**Location score (LS)** = 0.55 * (Environment LSS) + 0.3 * (Emergency Preparedness LSS) + 0.15 * Temperature
 
 **Resource score (RS)** = 0.4 * (FS) + 0.1 * (LS) + ASS
 
