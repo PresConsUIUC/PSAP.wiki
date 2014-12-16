@@ -1,10 +1,12 @@
 The following formulas use a score range of 0 to 1. (Can be normalized to any scale for display.)
 
+## Assessment sections
+
 **Question score (QS)** = Response score * question weight
 
-**Assessment section weight (ASW)** = 0.05 (Storage|Container ASS); 0.05 (Use|Access ASS); 0.4 (Condition ASS)
+**Assessment section score (ASS)** = (sum of QS in section / # of questions in section)
 
-**Assessment section score (ASS)** = (sum of QS in section / # of questions in section) * ASW
+## Formats
 
 #### _If format is Unbound Paper --> Original Document_
 
@@ -18,10 +20,14 @@ The following formulas use a score range of 0 to 1. (Can be normalized to any sc
 
 **Format score (FS)** = Score of selected format
 
+## Institutions
 
-#### _All Formats_
-**Location score (LS)** = 0.55 * (Environment LSS) + 0.3 * (Emergency Preparedness LSS) + 0.15 * Temperature
+**Institution score** = (sum of QS / # of questions)
 
-**Resource score (RS)** = 0.4 * (FS) + 0.1 * (LS) + ASS
+## Locations
 
-**Institution score** = sum of RS in institution / # of assessed resources in institution
+**Location score (LS)** (sum of QS / # of questions) + 0.15 * Temperature
+
+## Resources
+
+**Resource score (RS)** = (sum of QS / # of questions) + 0.4 * (FS) + 0.1 * (LS)
