@@ -4,11 +4,15 @@ These instructions will assist in getting the PSAP application running on your l
 
 ### Preparing your environment
 
-#### 1) Install a package manager
+#### 1) Install Xcode
+
+[https://developer.apple.com/xcode/downloads/](https://developer.apple.com/xcode/downloads/)
+
+#### 2) Install a package manager
 
 You could choose Brew instead, but these instructions use MacPorts. Follow the instructions in the "Quickstart" section here: [https://www.macports.org/install.php](https://www.macports.org/install.php)
 
-#### 2) Install dependencies:
+#### 3) Install dependencies:
 
 `$ sudo port install git`
 
@@ -18,7 +22,7 @@ You could choose Brew instead, but these instructions use MacPorts. Follow the i
 
 `$ sudo port install postgresql94-server`
 
-#### 3) Set up PostgreSQL:
+#### 4) Set up PostgreSQL:
 
 `$ sudo mkdir -p /opt/local/var/db/postgresql94`
 
@@ -68,7 +72,7 @@ Create a psap user:
 
 `postgres=# \q`
 
-#### 4) Install RVM:
+#### 5) Install RVM:
 
 `$ sudo port install curl`
 
@@ -76,29 +80,29 @@ Create a psap user:
 
 `$ source ~/.bash_profile`
 
-#### 5) Install Ruby 2.1.1
+#### 6) Install Ruby 2.1.1
 
 `$ rvm install ruby-2.1.1`
 
 If you get a message about "permission denied" related to `/etc/openssl`, ignore it.
 
-#### 6) Install Bundler
+#### 7) Install Bundler
 
 `$ gem install bundler`
 
-#### 7) Check out the PSAP code:
+#### 8) Check out the PSAP code:
 
 `$ git clone https://github.com/PresConsUIUC/PSAP.git psap`
 
 `$ cd psap`
 
-#### 8) Install the gems required by the application:
+#### 9) Install the gems required by the application:
 
-`$ gem install pg -v '0.17.1' -- --with-pg-config=/opt/local/lib/postgresql94/bin/pg_config`
+`$ bundle config build.pg --with-pg-config=/opt/local/lib/postgresql94/bin/pg_config`
 
 `$ bundle install`
 
-#### 9)
+#### 10)
 
 `$ cp config/database.template.yml config/database.yml`
 
