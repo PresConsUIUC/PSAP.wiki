@@ -1,5 +1,5 @@
 PSAP is configured to use Capistrano for deployment. At UIUC, it runs in
-Passenger Standalone, proxied behind Apache.
+Passenger Standalone, reverse-proxied behind Apache.
 
 See [here](https://wiki.cites.illinois.edu/wiki/display/libit/psap.library.illinois.edu) for information about the psap.library.illinois.edu VM.
 
