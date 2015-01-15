@@ -118,33 +118,7 @@ At this point, the application is installed and ready to run, with one exception
 
 ### Running the application
 
-#### 1) Start PostgreSQL:
-
-`$ sudo launchctl load -w /Library/LaunchDaemons/org.macports.postgresql94-server.plist`
-
-The above command will start PostgreSQL **and** make it start up every time your computer boots. To stop that:
-
-`$ sudo launchctl unload /Library/LaunchDaemons/org.macports.postgresql94-server.plist`
-
-#### 2) Seed the database:
-
-`$ bundle exec rake db:setup`
-
-#### 3) Start the built-in web server:
-
-`$ rails server`
-
-This command won't stop running; just leave the terminal window open, and type ctrl+C or close it to stop it.
-
-#### 4) Go to [http://localhost:3000/](http://localhost:3000/) in a web browser.
-
-Sign in as "normal" or "admin" with password "password".
-
-### In the future, to update to the latest changes:
-
-`$ git pull`
-
-`$ bundle exec rake db:setup`
+See [RunningTheApplication](RunningTheApplication).
 
 ***
 
