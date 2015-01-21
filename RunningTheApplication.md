@@ -2,11 +2,15 @@ These instructions pick up where [PreparingADevelopmentEnvironment](PreparingADe
 
 ## 1) Start PostgreSQL:
 
-`$ sudo launchctl load -w /Library/LaunchDaemons/org.macports.postgresql94-server.plist`
+### Automatically at boot
 
-The above command will start PostgreSQL **and** make it start up every time your computer boots. To stop that:
+Start: `$ sudo launchctl load -w /Library/LaunchDaemons/org.macports.postgresql94-server.plist`
 
-`$ sudo launchctl unload /Library/LaunchDaemons/org.macports.postgresql94-server.plist`
+Stop: `$ sudo launchctl unload /Library/LaunchDaemons/org.macports.postgresql94-server.plist`
+
+### One time only
+
+`$ sudo su postgres -c '/opt/local/lib/postgresql94/bin/pg_ctl -D /opt/local/var/db/postgresql94/defaultdb start'`
 
 ## 2) Seed the database:
 
