@@ -24,7 +24,7 @@ This command won't stop running; just leave the terminal window open, and type c
 
 ## 4) Accessing the website
 
-### From a desktop web browser:
+### From the same computer:
 
 Go to [http://localhost:3000/](http://localhost:3000/) in a web browser.
 
