@@ -26,6 +26,16 @@ This command won't stop running; just leave the terminal window open, and type c
 
 Sign in as "normal" or "admin" with password "password".
 
+### Using another device, like a smartphone, as a client:
+
+1) Ensure that both the device and the server are on the same network
+
+2) Start the PSAP application as usual as in step 3 above
+
+3) In a terminal window, type 'ifconfig', look for the entry labeled "en1", and note the IP address ("inet")
+
+4) Connect to it on port 3000 in your device's web browser: x.x.x.x:3000
+
 # In the future, to update to the latest changes:
 
 `$ git pull`
