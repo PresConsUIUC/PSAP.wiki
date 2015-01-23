@@ -22,19 +22,23 @@ Stop: `$ sudo launchctl unload /Library/LaunchDaemons/org.macports.postgresql94-
 
 This command won't stop running; just leave the terminal window open, and type ctrl+C or close it to stop it.
 
-## 4) Go to [http://localhost:3000/](http://localhost:3000/) in a web browser.
+## 4) Accessing the website
+
+### From a desktop web browser:
+
+Go to [http://localhost:3000/](http://localhost:3000/) in a web browser.
 
 Sign in as "normal" or "admin" with password "password".
 
-### Using another device, like a smartphone, as a client:
+### From another device, such as a smartphone:
 
 1) Ensure that both the device and the server are on the same network
 
-2) Start the PSAP application as usual as in step 3 above
+2) Do a Spotlight search for "network utility" and open it
 
-3) In a terminal window, type 'ifconfig', look for the entry labeled "en1", and note the IP address ("inet")
+3) Choose "Wi-Fi (enX)" in the pull-down menu
 
-4) Connect to it on port 3000 in your device's web browser: x.x.x.x:3000
+4) Connect to that IP address in your device's web browser: http://x.x.x.x:3000
 
 # In the future, to update to the latest changes:
 
