@@ -26,8 +26,8 @@ The following formulas use a score range of 0 to 1. (Can be normalized to any sc
 
 ## Locations
 
-**Location score (LS)** (sum of QS / # of questions) * 0.7 + 0.15 * Temperature + 0.15 * RH
+**Location score (LS)** (sum of QS / # of questions)
 
 ## Resources
 
-**Resource score (RS)** = (sum of QS / # of questions) + 0.4 * (FS) + 0.1 * (LS)
+**Resource score (RS)** = (sum of QS / # of questions) + 0.4 * (FS) + 0.05 * (LS) + 0.025 * Temperature + 0.025 * RH
