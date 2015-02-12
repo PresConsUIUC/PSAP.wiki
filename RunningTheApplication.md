@@ -16,6 +16,8 @@ Stop: `$ sudo launchctl unload /Library/LaunchDaemons/org.macports.postgresql94-
 
 `$ bundle exec rake db:setup`
 
+(This will wipe out the PSAP database if it already exists.)
+
 ## 3) Start the built-in web server:
 
 `$ rails server`
@@ -49,3 +51,5 @@ Sign in as "normal" or "admin" with password "password".
 During this step, if you get an error about the database being in use, you might have to stop the web server (see above) and try again.
 
 If you get any errors about missing gems, run `$ bundle install`.
+
+If you get any errors about database migrations, run `$ bundle exec db:migrate.` This shouldn't harm any of the content in the database.
