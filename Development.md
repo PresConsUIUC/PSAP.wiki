@@ -18,4 +18,4 @@ Standard Rails idioms are used where possible.
 
 ## Assessment Questions
 
-The assessment questions were originally authored in an Excel spreadsheet: `db/seed_data/assessment_questions.xslx`. The `db:seed` rake task parses this spreadsheet and ingests its content. There is no provision for updating the questions once they've been seeded; you'll have to manually go into the database.
+The assessment questions were originally authored in an Excel spreadsheet: `db/seed_data/questionDependencies.xslx`. The `db:seed` rake task parses this spreadsheet and ingests its content. There is no provision for updating the questions once they've been seeded.
