@@ -52,4 +52,4 @@ During this step, if you get an error about the database being in use, you might
 
 If you get any errors about missing gems, run `$ bundle install`.
 
-If you get any errors about database migrations, run `$ bundle exec db:migrate.` This shouldn't harm any of the content in the database.
+If you get any errors about database migrations, run `$ bundle exec rake db:migrate.` This shouldn't harm any of the content in the database.
