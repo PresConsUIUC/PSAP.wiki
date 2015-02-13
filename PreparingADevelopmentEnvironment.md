@@ -14,6 +14,8 @@ You could choose Brew instead, but these instructions use MacPorts. Follow the i
 
 #### 3) Install dependencies:
 
+(All the lines that begin with `$` mean that you have to type them into a Terminal window, found in Applications/Utilities/Terminal.)
+
 `$ sudo port install git`
 
 `$ sudo port install ImageMagick`
@@ -119,9 +121,3 @@ At this point, the application is installed and ready to run, with one exception
 ### Running the application
 
 See [RunningTheApplication](RunningTheApplication).
-
-***
-
-## Linux
-
-This hasn't been written yet, but the steps are substantially the same as OS X with the substitution of `apt-get` or `yum` etc. commands for MacPorts commands.
