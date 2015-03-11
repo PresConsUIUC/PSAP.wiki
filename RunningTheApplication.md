@@ -1,14 +1,26 @@
-These instructions pick up where [PreparingADevelopmentEnvironment](PreparingADevelopmentEnvironment) left off. Once that is complete, the following instructions will get the application running in development mode.
+These instructions pick up where [PreparingADevelopmentEnvironment](PreparingADevelopmentEnvironment) left off. The following instructions will launch the application in development mode.
 
 ## 1) Start PostgreSQL:
 
-### Automatically at boot
+### Automatically at login (Homebrew)
+
+Start: `$ ln -sfv /usr/local/opt/postgresql/*.plist ~/Library/LaunchAgents`
+
+`$ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.postgresql.plist`
+
+Stop: `$ launchctl unload ~/Library/LaunchAgents/homebrew.mxcl.postgresql.plist`
+
+### Automatically at boot (MacPorts)
 
 Start: `$ sudo launchctl load -w /Library/LaunchDaemons/org.macports.postgresql94-server.plist`
 
 Stop: `$ sudo launchctl unload /Library/LaunchDaemons/org.macports.postgresql94-server.plist`
 
-### One time only
+### One time only (Homebrew)
+
+`$ postgres -D /usr/local/var/postgres`
+
+### One time only (MacPorts)
 
 `$ sudo su postgres -c '/opt/local/lib/postgresql94/bin/pg_ctl -D /opt/local/var/db/postgresql94/defaultdb start'`
 
