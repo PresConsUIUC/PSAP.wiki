@@ -1,60 +1,49 @@
 These instructions pick up where [PreparingADevelopmentEnvironment](PreparingADevelopmentEnvironment) left off.
 
-## Homebrew
+### 1) Change to the psap folder:
 
-### 1) Start PostgreSQL
+`$ cd ~/Projects/psap` (or wherever you put the application)
 
-#### Automatically at login
+### 2) Start PostgreSQL (Homebrew)
+
+#### Automatically at login (consumes about 50MB of RAM constantly)
 
 Start: `$ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.postgresql.plist`
 
 Stop: `$ launchctl unload ~/Library/LaunchAgents/homebrew.mxcl.postgresql.plist`
 
-#### One time only
+#### *OR* one time only
 
 `$ postgres -D /usr/local/var/postgres`
 
-### 2) Seed the database:
+Type ctrl+C or close the terminal window to stop it.
 
-`$ bundle exec rake db:setup`
+### 2) Start PostgreSQL (MacPorts)
 
-(This will wipe out the PSAP database if it already exists.)
-
-### 3) Start the built-in web server:
-
-`$ rails server`
-
-This command won't stop running; just leave the terminal window open, and type ctrl+C or close it to stop it.
-
-
-
-## MacPorts
-
-### 1) Start PostgreSQL:
-
-#### Automatically at boot
+#### Automatically at boot (consumes about 50MB of RAM constantly)
 
 Start: `$ sudo launchctl load -w /Library/LaunchDaemons/org.macports.postgresql94-server.plist`
 
 Stop: `$ sudo launchctl unload /Library/LaunchDaemons/org.macports.postgresql94-server.plist`
 
-#### One time only
+#### *OR* one time only
 
 `$ sudo su postgres -c '/opt/local/lib/postgresql94/bin/pg_ctl -D /opt/local/var/db/postgresql94/defaultdb start'`
 
-### 2) Seed the database:
+Type ctrl+C or close the terminal window to stop it.
+
+### 3) Seed the database:
 
 `$ bundle exec rake db:setup`
 
 (This will wipe out the PSAP database if it already exists.)
 
-### 3) Start the built-in web server:
+### 4) Start the built-in web server:
 
 `$ rails server`
 
 This command won't stop running; just leave the terminal window open, and type ctrl+C or close it to stop it.
 
-----
 
 ## Accessing the website
 
