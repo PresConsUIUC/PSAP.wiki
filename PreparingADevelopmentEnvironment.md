@@ -28,7 +28,7 @@ If Homebrew is already installed, skip this step. Otherwise, follow the instruct
 
 `$ initdb /usr/local/var/postgres`
 
-To start PostgreSQL at login, follow the instructions it gives you. Otherwise, it will be explained how to start and stop it manually later. (This saves a meager amount of RAM when you're not using it.)
+`$ ln -sfv /usr/local/opt/postgresql/*.plist ~/Library/LaunchAgents`
 
 ### 4) Install RVM:
 
