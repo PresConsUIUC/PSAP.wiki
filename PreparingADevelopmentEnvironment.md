@@ -38,7 +38,7 @@ If Homebrew is already installed, skip this step. Otherwise, follow the instruct
 
 ### 5) Install Ruby
 
-`$ rvm install ruby-2.1.1`
+`$ rvm install ruby-2.2.2`
 
 ### 6) Install Bundler
 
@@ -162,9 +162,9 @@ Create a psap user:
 
 `$ source ~/.bash_profile`
 
-### 6) Install Ruby 2.1.1
+### 6) Install Ruby
 
-`$ rvm install ruby-2.1.1`
+`$ rvm install ruby-2.2.2`
 
 If you get a message about "permission denied" related to `/etc/openssl`, ignore it.
 
