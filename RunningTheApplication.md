@@ -40,7 +40,7 @@ Type ctrl+C or close the terminal window to stop it.
 
 ### 4) Start the built-in web server:
 
-`$ rails server`
+`$ bin/rails server`
 
 This command won't stop running; just leave the terminal window open, and type ctrl+C or close it to stop it.
 
