@@ -40,29 +40,26 @@ If Homebrew is already installed, skip this step. Otherwise, follow the instruct
 
 `$ rvm install ruby-2.2.2`
 
-### 6) Install Bundler
-
-`$ gem install bundler`
-
-### 7) Check out the PSAP code:
+### 6) Check out the PSAP code:
 
 `$ git clone https://github.com/PresConsUIUC/PSAP.git psap`
 
 `$ cd psap`
 
+### 7) Install Bundler
+
+`$ gem install bundler`
+
 ### 8) Install the gems required by the application:
 
 `$ bundle install`
 
-### 9) Configure PSAP to use the database
+### 9) Configure PSAP
 
 `$ cp config/database.template.yml config/database.yml`
+`$ cp config/psap.template.yml config/psap.yml`
 
-`$ open config/database.yml -a /Applications/TextEdit.app`
-
-In the `development:` and `test:` sections, change `username:` to your OS X username, and leave `password:` blank. Then File --> Save.
-
-## Getting mail to work (optional)
+## Get mail to work (optional)
 
 This is optional; if you skip it, you can still log in and explore 99% of the application's functionality.
 
@@ -168,15 +165,15 @@ Create a psap user:
 
 If you get a message about "permission denied" related to `/etc/openssl`, ignore it.
 
-### 7) Install Bundler
-
-`$ gem install bundler`
-
-### 8) Check out the PSAP code:
+### 7) Check out the PSAP code:
 
 `$ git clone https://github.com/PresConsUIUC/PSAP.git psap`
 
 `$ cd psap`
+
+### 8) Install Bundler
+
+`$ gem install bundler`
 
 ### 9) Install the gems required by the application:
 
@@ -184,9 +181,10 @@ If you get a message about "permission denied" related to `/etc/openssl`, ignore
 
 `$ bundle install`
 
-### 10) Configure PSAP to use the database
+### 10) Configure PSAP
 
 `$ cp config/database.template.yml config/database.yml`
+`$ cp config/psap.template.yml config/psap.yml`
 
 ## Getting mail to work (optional)
 
