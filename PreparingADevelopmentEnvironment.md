@@ -20,7 +20,7 @@ If Homebrew is already installed, skip this step. Otherwise, follow the instruct
 
 `$ brew install ImageMagick`
 
-`$ brew install ffmpeg --with-x264 --with-a52 --with-vpx`
+`$ brew install ffmpeg --with-x264 --with-a52 --with-libvpx --with-libvorbis`
 
 `$ brew install postgres`
 
