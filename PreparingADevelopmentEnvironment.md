@@ -24,41 +24,49 @@ If Homebrew is already installed, skip this step. Otherwise, follow the instruct
 
 `$ brew install postgres`
 
+## 4) Set up PostgreSQL
+
 `$ initdb /usr/local/var/postgres`
 
 `$ ln -sfv /usr/local/opt/postgresql/*.plist ~/Library/LaunchAgents`
 
-## 4) Install RVM:
+`$ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.postgresql.plist`
+
+This will cause PostgreSQL to be started every time you log in to your Mac. When you are permanently done using the PSAP, do:
+
+`$ launchctl unload ~/Library/LaunchAgents/homebrew.mxcl.postgresql.plist`
+
+## 5) Install RVM:
 
 `$ \curl -sSL https://get.rvm.io | bash -s stable`
 
 `$ source ~/.bash_profile`
 
-## 5) Check out the PSAP code:
+## 6) Check out the PSAP code:
 
 `$ git clone https://github.com/PresConsUIUC/PSAP.git psap`
 
 `$ cd psap`
 
-## 6) Install Ruby
+## 7) Install Ruby
 
 `$ rvm install "$(< .ruby-version)"`
 
-## 7) Install Bundler
+## 8) Install Bundler
 
 `$ gem install bundler`
 
-## 8) Install the gems required by the application:
+## 9) Install the gems required by the application:
 
 `$ bundle install`
 
-## 9) Configure the application
+## 10) Configure the application
 
 `$ cp config/database.template.yml config/database.yml`
 
 `$ cp config/psap.template.yml config/psap.yml`
 
-# Get mail to work (optional)
+## 11) Get mail to work (optional)
 
 At this point, the application is installed and ready to run, with one exception: if you want outgoing emails to work -- necessary for new user signups, user account email address changes, and password resets:
 
