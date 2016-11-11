@@ -2,7 +2,7 @@ The Collection ID Guide, Advanced Help, and User Manual exist as folder-bundles 
 
 ## Guidelines for authoring
 
-When changing Collection ID Guide Advanced Help, or User Manual content, **make changes only to the folder bundle** (the `CollectionIDGuide-HTML`, `AdvHelp`, or `UserManual` folders). All image, video, and HTML filenames must be unique throughout the bundle.
+When changing this content, **make changes only to the folder bundle** (the `CollectionIDGuide`, `AdvHelp`, or `UserManual` folders). All image, video, and HTML filenames must be unique throughout the bundle.
 
 ### URLs
 
@@ -42,6 +42,6 @@ This link **will not** work when previewing the bundle HTML in a web browser.
 ## Getting changes into the application
 
 1. Copy the folder bundle you just changed into `db/seed_data`, overwriting the current copy.
-2. Run the following command to generate derivative images/videos and update the `<img>` and `<video>` tags appropriately: `$ bundle exec rake psap:generate_derivatives`. Note that this will create a bunch of duplicate/identical derivatives that should be manually reverted with git.
+2. Run the following command to generate derivative images/videos: `$ bundle exec rake psap:generate_derivatives`.
 3. Commit changes with git.
 4. Re-seed the content in the database: `$ bundle exec rake psap:seed_static_content`. This command is safe to run in production. In development, `db:seed` will run it automatically.
