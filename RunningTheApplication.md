@@ -4,27 +4,13 @@ These instructions pick up where [PreparingADevelopmentEnvironment](PreparingADe
 
 `$ cd ~/Projects/psap` (or wherever you put the application)
 
-## 2) Start PostgreSQL
-
-### Automatically at login (consumes about 50MB of RAM constantly)
-
-Start: `$ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.postgresql.plist`
-
-Stop: `$ launchctl unload ~/Library/LaunchAgents/homebrew.mxcl.postgresql.plist`
-
-### *OR* one time only
-
-`$ postgres -D /usr/local/var/postgres`
-
-Type ctrl+C or close the terminal window to stop it.
-
-## 3) Seed the database:
+## 2) Seed the database (optional):
 
 `$ bundle exec rake db:setup`
 
 (This will wipe out any user data that already exists.)
 
-## 4) Start the built-in web server:
+## 3) Start the application
 
 `$ bin/rails server`
 
