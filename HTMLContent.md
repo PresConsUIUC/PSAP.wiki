@@ -18,6 +18,8 @@ These correspond to bundle HTML files of:
 * AdvHelp/page.html
 * UserManual/page.html
 
+Because filenames map to URLs, they should be changed only as a last resort, as this may cause broken links.
+
 ### Links
 
 #### Within a bundle
