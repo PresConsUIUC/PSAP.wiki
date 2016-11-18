@@ -1,6 +1,6 @@
 # Collection ID Guide, Advanced Help, User Manual
 
-See HTMLBundles.
+See [HTMLBundles](HTMLBundles).
 
 # Other HTML pages within the application
 
