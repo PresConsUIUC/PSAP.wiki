@@ -20,6 +20,10 @@ These correspond to bundle HTML files of:
 
 Because filenames map to URLs, they should be changed only as a last resort, as this may cause broken links.
 
+### File Encoding
+
+HTML files must be UTF-8-encoded. Whatever text editor you are using, make sure it is set to save files in this encoding.
+
 ### Links
 
 #### Within a bundle
@@ -39,7 +43,7 @@ This link **will not** work when previewing the bundle HTML in a web browser.
 1. Images should be placed in an `images` subfolder (like all the other images) and videos in a `videos` subfolder.
 2. Full-sized images should be at least 3000 pixels on the longest side, if possible (or two times the width of the entry in [StaticPageImporter::PROFILES](https://github.com/PresConsUIUC/PSAP/blob/develop/app/models/static_page_importer.rb#L3) whose `type` is `full`). There is no benefit to anything larger. If all you have is smaller, that's OK.
 3. Don't create web-ready images yourself. This will be done automatically.
-4. Reference only your full-sized images in `<img src="">` attributes. There is no need to add `height` or `width` tags, as they will be replaced.
+4. Reference only your full-sized images in `<img src="">` attributes, like `<img src="images/myimage.jpg">` (note forward slash). There is no need to add `height` or `width` tags, as they will be replaced.
 
 ## Getting changes into the application
 
