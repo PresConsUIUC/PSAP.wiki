@@ -2,9 +2,24 @@ The following formulas use a score range of 0 to 1. (Can be normalized to any sc
 
 ## Assessment sections
 
+### Question score (no dependents)
+
 **Question score (QS)** = Response score * question weight
 
+### Question score (one dependent)
+
+**Question score (QS)** = Response score * parent score * question weight
+
+### Question score (two dependents)
+
+**Question score (QS)** = ((Response score 1 * parent score) + (response score 2 * parent score)) * question weight
+
 **Assessment section score (ASS)** = (sum of QS in section / # of questions in section)
+
+
+
+
+
 
 ## Formats
 
