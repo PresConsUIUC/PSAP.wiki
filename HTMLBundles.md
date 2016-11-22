@@ -53,4 +53,4 @@ This link **will not** work when previewing the bundle HTML in a web browser.
 1. Copy the folder bundle you just changed into `db/seed_data`, overwriting the current copy.
 2. Run the following command to generate derivative images/videos: `$ bundle exec rake psap:generate_derivatives`.
 3. Commit changes with git.
-4. Re-seed the content in the database: `$ bundle exec rake psap:seed_static_content`. This command is safe to run in production. In development, `db:seed` will run it automatically.
+4. Re-seed the content in the database: `$ bundle exec rake psap:seed_html_bundles`. This command is safe to run in production. In development, `db:seed` will run it automatically.
