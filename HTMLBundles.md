@@ -43,8 +43,10 @@ This link **will not** work when previewing the bundle HTML in a web browser.
 1. Images should be placed in an `images` subfolder (like all the other images) and videos in a `videos` subfolder.
 2. Full-sized images should be at least 3000 pixels on the longest side, if possible (or two times the width of the entry in [StaticPageImporter::PROFILES](https://github.com/PresConsUIUC/PSAP/blob/develop/app/models/static_page_importer.rb#L3) whose `type` is `full`). There is no benefit to anything larger. If all you have is smaller, that's OK.
 3. Don't create web-ready images yourself. This will be done automatically.
-4. Reference only your full-sized images in `<img src="">` attributes, like `<img src="images/myimage.jpg">` (note forward slash). There is no need to add `height` or `width` tags, as they will be replaced.
-5. Make sure the case in the `src` attribute matches the filename. For example, if the image is named `MyImage.jpg`, set the `src` to that exactly. Even though setting it to `myimage.jpg` may appear to work, it will cause problems later.
+4. Don't modify an image without renaming it, otherwise the change won't propagate to the auto-generated web-ready images from the previous step.
+5. Reference only your full-sized images in `<img src="">` attributes, like `<img src="images/myimage.jpg">` (note forward slash). There is no need to add `height` or `width` tags, as they will be replaced.
+6. Make sure the case in the `src` attribute matches the filename. For example, if the image is named `MyImage.jpg`, set the `src` to that exactly. Even though setting it to `myimage.jpg` may appear to work, it will cause problems later.
+
 
 ## Getting changes into the application
 
