@@ -38,11 +38,11 @@ Sign in as `normal` or `admin` with password `password`.
 
 `$ git pull`
 
-## Updating static HTML content (CIDG, advanced help, user manual)
+## Updating the HTML bundles (CIDG, advanced help, user manual)
 
 `$ git pull`
 
-`$ bundle exec rake psap:seed_static_content`
+`$ bundle exec rake psap:seed_html_bundles`
 
 ## Updating assessment questions
 
