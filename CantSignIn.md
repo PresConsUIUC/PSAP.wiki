@@ -17,3 +17,9 @@ An account has to be both **confirmed** and **enabled** in order to be able to s
 2. Check whether the account is enabled by looking up the user on the users page. If not, enable it.
 3. Check that they are using the correct username and password. Look up the user in the users table to find their username. Verify proper capitalization.
 4. If they still can't sign in, ask them to reset their password by clicking the "forgot?" link in the sign-in area of the landing page. This will take them through the password reset process. (Passwords are encrypted and we can't see them.)
+    * It's very rare, but there has been one instance where a user couldn't get through this process because the UIUC's SMTP server couldn't deliver emails (which are part of the reset process) to their address. In this case, the workaround is to:
+        1. ssh into the PSAP VM as the `psap` user
+        2. Invoke `bin/rails console`
+        3. Find the user's `User` object: `User.find_by_username('...')` or `find_by_last_name('...')` (or whatever)
+        4. `user.update!(password: 'some temporary password')`
+        5. Email this new password to the user and ask them to change it
