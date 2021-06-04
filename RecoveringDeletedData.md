@@ -11,9 +11,8 @@ To deal with this situation, the PSAP application has functionality to bulk-expo
 3. Copy the file into the development environment and load it into PostgreSQL, e.g.:
 
 ```sh
-$ dropdb psap_development
-$ createdb psap_development -T template0
-$ psql -f backup.sql psap_development
+$ createdb psap_backup -T template0
+$ psql -f backup.sql psap_backup
 ```
 
 4. Edit the PSAP application's `database.yml` to use the recovered database.
