@@ -8,12 +8,20 @@ To deal with this situation, the PSAP application has functionality to bulk-expo
 
 2. Locate the backup file. (For psap.library.illinois.edu, see [here](https://wiki.illinois.edu/wiki/display/libit/psap.library.illinois.edu))
 
-3. Copy the file into the development environment and load it into PostgreSQL. Edit the PSAP application's `database.yml` to use the recovered database.
+3. Copy the file into the development environment and load it into PostgreSQL, e.g.:
 
-4. Find the institution's ID. This will appear in URLs as: `/institutions/:id`
+```sh
+$ dropdb psap_development
+$ createdb psap_development -T template0
+$ psql -f backup.sql psap_development
+```
 
-5. Use that ID to export all of the institution's data: `bundle exec rake psap:export_institution[:id] > recovered.json`
+4. Edit the PSAP application's `database.yml` to use the recovered database.
 
-6. Copy this file onto the production server.
+5. Find the institution's ID. This will appear in URLs as: `/institutions/:id`
 
-7. Load it into the application: `bundle exec rake psap:import_institution[/path/to/recovered.json]`
+6. Use that ID to export all of the institution's data: `bundle exec rake psap:export_institution[:id] > recovered.json`
+
+7. Copy this file onto the production server.
+
+8. Load it into the application: `bundle exec rake psap:import_institution[/path/to/recovered.json]`
